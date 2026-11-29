@@ -1,5 +1,7 @@
 # 技术方案比对（tech-solution-compare）
 
+**仓库**：[github.com/462184293/tech-solution-compare](https://github.com/462184293/tech-solution-compare)　·　**许可**：[MIT](LICENSE)　·　**形态**：WorkBuddy Skill（固定 8 页交付版式）
+
 把一份**标的方案**（自己的技术方案）与一份**专利清单**逐篇做技术方案比对，输出可直接交付的 8 页 Excel。
 
 这是一个 WorkBuddy Skill 技能包：`tech-solution-compare/` 是可独立安装的技能本体，附带示例数据（全部虚构）与交付物版式资产。
@@ -263,6 +265,7 @@ python3 scripts/aggregate_results.py --run-dir /path/to/run_dir --out /path/to/�
 ```text
 项目根/
 ├── README.md                     本文件
+├── CONTRIBUTING.md               参与与修改指南（自检清单、红线、提交规范）
 ├── LICENSE                       MIT
 ├── .gitignore
 └── tech-solution-compare/        ★ 技能本体（可独立复制到 ~/.workbuddy/skills/）
