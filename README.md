@@ -266,6 +266,7 @@ python3 scripts/aggregate_results.py --run-dir /path/to/run_dir --out /path/to/�
 项目根/
 ├── README.md                     本文件
 ├── CONTRIBUTING.md               参与与修改指南（自检清单、红线、提交规范）
+├── CHANGELOG.md                  版本记录
 ├── LICENSE                       MIT
 ├── .gitignore
 └── tech-solution-compare/        ★ 技能本体（可独立复制到 ~/.workbuddy/skills/）
