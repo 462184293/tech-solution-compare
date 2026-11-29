@@ -1,0 +1,111 @@
+[
+  {
+    "pub_no": "CN000000001A",
+    "similarity": 95,
+    "relevance": "high",
+    "relevance_level": "高",
+    "relevance_note": "丝杠驱动、滑轨锁止、电流防夹三特征均对应；仅锁止销布置不同",
+    "confidence": "高",
+    "same_points": "丝杠两端固定于地轨并由齿轮箱输出齿轮啮合驱动，座椅支架沿地轨纵向移动；锁止销插入定位孔保持位置；以电机电流判定遇阻并反向退让",
+    "diff_points": "标的锁止销为侧置独立布置，非同轴；标的无「双电机同步驱动」限定",
+    "block_b": {
+      "independent_claim_sim": 95,
+      "same": "独权在丝杠驱动、滑轨锁止、电流防夹三特征上与标的全部对应，落入保护范围可能性高",
+      "diff": "标的锁止销为侧置独立布置，非同轴；无「双电机同步驱动」限定",
+      "note": "三项核心特征均对应，建议逐篇精读并核对从权"
+    },
+    "block_c": {
+      "dependent_claims": "从权 4、6",
+      "same": "从权 4：防夹电流阈值随环境温度动态标定；从权 6：锁止销到位后二次确认电流",
+      "independent_check": "否（独权已覆盖整体）",
+      "suggestion": "独权已覆盖，从权作补充证据，精读时一并核对"
+    },
+    "block_d": {
+      "patent_features": "独权：两根平行地轨 + 丝杠螺母 + 齿轮箱 + 驱动电机 + 锁止销；说明书另及电流检测遇阻判定",
+      "target_missing_features": "标的无「锁止销与丝杠同轴布置」；无「双电机同步驱动」",
+      "diff_judgment": "部分差异化",
+      "clearance": "不能给出不侵权结论：三项核心特征均与标的对应，仅在锁止布置方式上存在差异",
+      "note": "存在重叠→回归相似度95%"
+    }
+  },
+  {
+    "pub_no": "CN000000002U",
+    "similarity": 70,
+    "relevance": "medium",
+    "relevance_level": "较高",
+    "relevance_note": "末端弹性缓冲与限位思路相近；标的无缓冲块，仅滑移导向部分重叠",
+    "confidence": "中",
+    "same_points": "说明书[0008]记载滑轨末端设弹性缓冲块，座椅支架滑移到位时压缩缓冲块吸收冲击，与标的的行程末端处理属同一技术问题",
+    "diff_points": "标的未设缓冲块、限位凸台与卡接槽，末端仅靠电机停止与软件限位",
+    "block_b": {
+      "independent_claim_sim": 0,
+      "same": "依 R1 仅按说明书三元（技术问题/手段/效果）比对，不细化独权",
+      "diff": "—",
+      "note": "失效不细化"
+    },
+    "block_c": null,
+    "block_d": {
+      "patent_features": "说明书手段：滑轨末端弹性缓冲块 + 限位凸台 + 导向斜面 + 缓冲块卡接槽",
+      "target_missing_features": "标的无末端弹性缓冲块、无限位凸台与卡接槽结构",
+      "diff_judgment": "完全差异化（安全）",
+      "clearance": "可给出不侵权初判：标的未采用末端缓冲块结构，滑移末端仅靠电机停止与软件限位",
+      "note": "失效→依 R1 说明书三元评价"
+    }
+  },
+  {
+    "pub_no": "CN000000003A",
+    "similarity": 35,
+    "relevance": "low",
+    "relevance_level": "一般",
+    "relevance_note": "同为座椅调节大类；旋转锁止与直线滑移无结构对应",
+    "confidence": "中",
+    "same_points": "同属汽车座椅位置调节装置，均解决座椅姿态切换后的可靠保持问题",
+    "diff_points": "标的为直线滑移，无转盘/锁止齿盘/复位弹簧",
+    "block_b": {
+      "independent_claim_sim": 35,
+      "same": "独权主题为旋转锁止，与标的直线滑移驱动无对应技术特征",
+      "diff": "标的为直线滑移，无转盘/锁止齿盘/复位弹簧",
+      "note": "审中·权项可能修改，建议跟踪"
+    },
+    "block_c": null,
+    "block_d": {
+      "patent_features": "独权：转盘 + 锁止齿盘 + 驱动小齿轮 + 齿盘复位弹簧 + 角度刻度盘",
+      "target_missing_features": "标的无转盘、锁止齿盘与复位弹簧等旋转锁止部件",
+      "diff_judgment": "完全差异化（安全）",
+      "clearance": "可给出不侵权初判：标的为直线滑移，无旋转锁止结构，运动形式不同",
+      "note": "主题不同→回归相似度35%"
+    }
+  },
+  {
+    "pub_no": "CN000000004U",
+    "similarity": 5,
+    "relevance": "irrelevant",
+    "relevance_level": "低",
+    "relevance_note": "权项仅限防尘罩卡扣，与标的丝杠驱动、锁止、防夹无关",
+    "confidence": "中",
+    "same_points": "无对应特征",
+    "diff_points": "权项主题为防尘罩卡扣，标的无对应结构",
+    "block_b": {
+      "independent_claim_sim": 5,
+      "same": "无对应特征",
+      "diff": "独权限定罩体卡钩与滑轨翻边卡接，标的无防尘罩卡扣结构",
+      "note": "权项不相关，说明书另有提及（见 E 页）"
+    },
+    "block_c": null,
+    "block_d": {
+      "patent_features": "独权：罩体 + 两侧卡钩 + 加强筋",
+      "target_missing_features": "标的无防尘罩及其卡钩结构",
+      "diff_judgment": "完全差异化（安全）",
+      "clearance": "权项层面安全：防尘罩卡扣与标的驱动/锁止/防夹无重叠",
+      "note": "说明书[0015]旁及丝杠驱动→列入 E 页备查"
+    },
+    "desc_mention": {
+      "title": "座椅滑轨防尘罩卡扣结构",
+      "legal_status_raw": "审中",
+      "claim_unrelated_note": "权项仅限定防尘罩卡扣与滑轨外侧的卡接关系，与标的丝杠驱动、锁止、防夹均无关",
+      "desc_excerpt": "说明书[0015]：本实施例的滑轨总成可包括沿地轨布置的丝杠、与丝杠啮合的驱动齿轮箱以及由电机驱动的滑移支架，防尘罩覆盖于滑轨上方以避免异物进入。",
+      "source_loc": "说明书[0015]",
+      "note": "仅陈列不分析"
+    }
+  }
+]

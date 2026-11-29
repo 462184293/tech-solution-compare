@@ -1,0 +1,8 @@
+[
+  {"pub_no": "CN000000001A", "family": "CN000000001A", "legal_status_raw": "有效", "dup_from": ["示例-检索式01"]},
+  {"pub_no": "CN000000002U", "family": "CN000000002U", "legal_status_raw": "失效（未缴年费）", "dup_from": ["示例-检索式01"]},
+  {"pub_no": "CN000000003A", "family": "CN000000003A", "legal_status_raw": "审中", "dup_from": ["示例-检索式02"]},
+  {"pub_no": "CN000000004U", "family": "CN000000004U", "legal_status_raw": "审中", "dup_from": ["示例-检索式02"]},
+  {"pub_no": "CN000000005U", "family": "CN000000001A", "legal_status_raw": "失效", "dup_from": ["示例-检索式01（上一批已收录）"]},
+  {"pub_no": "CN000000006A", "family": "CN000000003A", "legal_status_raw": "审中", "dup_from": ["示例-检索式02（本批重复报送）"]}
+]

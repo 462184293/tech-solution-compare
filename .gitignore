@@ -1,0 +1,23 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 工作区记忆与本地产物（含本机路径和工作日志，不入库）
+.workbuddy/
+
+# 构建产物
+dist/
+
+# 运行输出
+outputs/
+*.log
+
+# 真实数据不入库：samples/ 下只保留虚构示例（标的方案、示例清单、run_demo）
+# 真实批次请放在项目外或下列忽略目录，切勿提交
+samples/real_*/
+samples/run_2*/
